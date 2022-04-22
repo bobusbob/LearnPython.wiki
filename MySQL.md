@@ -5,8 +5,10 @@
 `USE gregs_list;` -- использовать БД\
 ## Создание таблицы
 
-`CREATE TABLE doughnut_list`\
-`(`\
-    `doughnut_name VARCHAR(10),`\
-    `doughnut_type VARCHAR(6)`\
-`);`\
+```
+CREATE TABLE doughnut_list
+(
+    doughnut_name VARCHAR(10),
+    doughnut_type VARCHAR(6)
+);
+```
