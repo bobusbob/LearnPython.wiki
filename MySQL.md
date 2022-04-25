@@ -14,6 +14,19 @@ CREATE TABLE doughnut_list
     doughnut_type VARCHAR(6)
 );
 ```
+## Insert table
+### Добавление данных в таблицу
+```
+INSERT INTO my_contacts
+(
+	last_name, first_name, email, gender, birthday, profession, location, STATUS, interests, seeking  	
+)
+VALUES
+(
+	'Андерсон', 'Джилиан','jill_anderson@breakneckpizza.com','Ж','1980-05-09','Писатель','Пало-Альто, СА',
+	'Не замужем','Каяк, террариум','Друзья'
+)
+```
 ### Просмотр структуры таблицы
 `DESC my_contacts;`
 ### Удаление таблицы
