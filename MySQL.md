@@ -14,7 +14,6 @@ CREATE TABLE doughnut_list
 );
 ```
 ## Просмотр структуры таблицы
-* [Просмотр структуры таблицы][Просмотр структуры таблицы]
 `DESC my_contacts;`
 ## Удаление таблицы
 `DROP TABLE my_contacts;`
