@@ -1,6 +1,6 @@
 # Краткая информация по MYSQL
 ## CreateDB
-## Создание БД
+(Создание БД)
 ```
 CREATE DATABASE name;
 USE gregs_list; -- использовать БД
