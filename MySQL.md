@@ -10,8 +10,9 @@ USE gregs_list; -- использовать БД
 ```
 CREATE TABLE doughnut_list
 (
-    doughnut_name VARCHAR(10),
-    doughnut_type VARCHAR(6)
+    doughnut_name VARCHAR(10) NOT NULL,  _# NOT NULL - запрещает вводить пустые значения в поле
+    doughnut_type VARCHAR(6),
+    doughnut_cost DEC(3,2) NOT NULL DEFAULT 1.00  _# DEFAULT 1.00 - добавляет значение по умолчанию 
 );
 ```
 ## Insert table
@@ -51,6 +52,9 @@ VALUES
 	'Андерсон', 'Джилиан','jill_anderson@breakneckpizza.com'
 )
 ```
+## SELECT
+### Выборка из таблицы
+SELECT * FROM my_contacts;
 
 
 ### Просмотр структуры таблицы
