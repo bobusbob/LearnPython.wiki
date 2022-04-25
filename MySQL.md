@@ -1,4 +1,5 @@
 # Краткая информация по MYSQL
+## CreateDB
 ## Создание БД
 ```
 CREATE DATABASE name;
