@@ -5,8 +5,7 @@
 CREATE DATABASE name;
 USE gregs_list; -- использовать БД
 ```
-## Таблицы
-
+## TABLE
 ### Создание таблицы
 ```
 CREATE TABLE doughnut_list
