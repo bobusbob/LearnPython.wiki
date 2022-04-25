@@ -5,7 +5,7 @@
 CREATE DATABASE name;
 USE gregs_list; -- использовать БД
 ```
-## TABLE
+## Table
 ### Создание таблицы
 ```
 CREATE TABLE doughnut_list
@@ -14,11 +14,12 @@ CREATE TABLE doughnut_list
     doughnut_type VARCHAR(6)
 );
 ```
-## Просмотр структуры таблицы
+### Просмотр структуры таблицы
 `DESC my_contacts;`
-## Удаление таблицы
+### Удаление таблицы
 `DROP TABLE my_contacts;`
-## Типы данных
+## Data types
+### Типы данных
 * INT (INTEGER) - целые числа
 * VARCHAR - текстовые данные длиной 255 символов
 * CHAR - данные с фиксированной длинной
