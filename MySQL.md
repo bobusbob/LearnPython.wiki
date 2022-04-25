@@ -1,8 +1,9 @@
 # Краткая информация по MYSQL
 ## Создание БД
-
-`CREATE DATABASE name;`\
-`USE gregs_list;` -- использовать БД\
+```
+CREATE DATABASE name;
+USE gregs_list; -- использовать БД
+```
 ## Таблицы
 
 ### Создание таблицы
