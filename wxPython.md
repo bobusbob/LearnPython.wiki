@@ -35,7 +35,7 @@ app.MainLoop() - главный цикл программы, объяснени�
 * pos=wx.DefaultPosition – позиция окна
 * size=wx.DefaultSize – размер окна
 * style=wx.DEFAULT_FRAME_STYLE – стиль окна
-#### Правильная запись в коде:
+#### style=:
 ```
     style=wx.DEFAULT_FRAME_STYLE|wx.MINIMIZE_BOX|wx.MAXIMIZE_BOX|wx.RESIZE_BORDER|wx.SYSTEM_MENU|wx.CAPTION|wx.CLOSE_BOX)
 ```
