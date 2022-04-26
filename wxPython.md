@@ -40,10 +40,10 @@ app.MainLoop() - главный цикл программы, объяснени�
     style=wx.DEFAULT_FRAME_STYLE|wx.MINIMIZE_BOX|wx.MAXIMIZE_BOX|wx.RESIZE_BORDER|wx.SYSTEM_MENU|wx.CAPTION|wx.CLOSE_BOX)
 ```
 Стили окна состоят из следующих констант:
-	* wx.MINIMIZE_BOX – активирует кнопку для свертывания окна
-	* wx.MAXIMIZE_BOX – кнопка для распахивания окна
-	* wx.RESIZE_BORDER – делаем окно с измеряемым размером
-	* wx.SYSTEM_MENU – разрешаем системное меню
-	* wx.CAPTION – разрешаем заголовок у окна
-	* wx.CLOSE_BOX - кнопка закрытия окна
-	* wx.CLIP_CHILDREN
+* wx.MINIMIZE_BOX – активирует кнопку для свертывания окна
+* wx.MAXIMIZE_BOX – кнопка для распахивания окна
+* wx.RESIZE_BORDER – делаем окно с измеряемым размером
+* wx.SYSTEM_MENU – разрешаем системное меню
+* wx.CAPTION – разрешаем заголовок у окна
+* wx.CLOSE_BOX - кнопка закрытия окна
+* wx.CLIP_CHILDREN
