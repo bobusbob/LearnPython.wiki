@@ -93,7 +93,11 @@ app.MainLoop()
 ![изображение](https://user-images.githubusercontent.com/77441119/165474683-03e522ed-5e02-4cc3-8f31-dedeb998fb04.png)\
 Вместо Panel, можно использовать:\
 ![изображение](https://user-images.githubusercontent.com/77441119/165474754-593df7b0-5aa1-4fbb-8fe8-17a3e93f0d00.png)
-
+#### Dynamic widgets (basic):
+#### Виджеты динамические (основные):
+![изображение](https://user-images.githubusercontent.com/77441119/165475255-1d64b805-0b5f-493f-9b49-8387100f17e0.png)
+#### Static widgets
+![изображение](https://user-images.githubusercontent.com/77441119/165475353-f8a6583b-8035-43c0-84b2-aad19aeb869d.png)
 
 
 
