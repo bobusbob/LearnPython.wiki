@@ -70,4 +70,23 @@ app.MainLoop() - главный цикл программы, объяснени�
 ![изображение](https://user-images.githubusercontent.com/77441119/165473376-e96cd4a0-b82f-4fca-9afa-f8c683bf6e07.png)
 * Строка статуса – определяется StatusBar
 
+***
+Для удобства использует создаваемы класс на основе wx.Frame\
+На его основе можно сделать шаблон окна:
+```
+import wx
+# Создаем класс на основе wx.Frame с конструктором
+class MyFrame(wx.Frame):
+    def __init__(self, parent, title):
+        super().__init__(parent, title=title)
+
+app = wx.App()
+
+frame = MyFrame(None, 'Hello World!')
+frame.Centre()
+frame.Show()
+
+app.MainLoop()
+
+```
 
