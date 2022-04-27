@@ -87,6 +87,13 @@ frame.Centre()
 frame.Show()
 
 app.MainLoop()
-
 ```
+## windows class
+## оконные классы
+![изображение](https://user-images.githubusercontent.com/77441119/165474683-03e522ed-5e02-4cc3-8f31-dedeb998fb04.png)\
+Вместо Panel, можно использовать:\
+![изображение](https://user-images.githubusercontent.com/77441119/165474754-593df7b0-5aa1-4fbb-8fe8-17a3e93f0d00.png)
+
+
+
 
