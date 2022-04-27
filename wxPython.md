@@ -53,3 +53,7 @@ app.MainLoop() - главный цикл программы, объяснени�
 * Maximize() - распахивает окно на весь экран
 * SetPosition(pt: wx.Point ) – помещает окно со смещением x, y пикселей от верхнего левого угла экрана
 * SetSize(x,y, width, height) – устанавливает положение и размер окна
+# Main structure interface
+## Общая структура интерфейсов
+![изображение](https://user-images.githubusercontent.com/77441119/165472330-a34dfd8c-9ec7-45ee-b00b-c230defb0fcf.png)
+
