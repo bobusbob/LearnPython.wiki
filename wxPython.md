@@ -98,6 +98,12 @@ app.MainLoop()
 ![изображение](https://user-images.githubusercontent.com/77441119/165475255-1d64b805-0b5f-493f-9b49-8387100f17e0.png)
 #### Static widgets
 ![изображение](https://user-images.githubusercontent.com/77441119/165475353-f8a6583b-8035-43c0-84b2-aad19aeb869d.png)
+## Create Menu
+## Создание меню
+* MenuBar – для создания панели меню
+* Menu – для создания вкладки меню
+* MunuItem – для создания отдельного пункта
+![изображение](https://user-images.githubusercontent.com/77441119/165491342-652a3b07-67f9-4e43-adfc-8bd3143ed309.png)
 
 
 
