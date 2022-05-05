@@ -54,8 +54,14 @@ VALUES
 ```
 ## SELECT
 ### Выборка из таблицы
+```
 SELECT * FROM my_contacts;
-
+```
+Выборка с определенными полями:
+```
+SELECT drink_name,main,SECOND FROM easy_drinks
+WHERE main = 'Содовая'
+```
 
 ### Просмотр структуры таблицы
 `DESC my_contacts;`
