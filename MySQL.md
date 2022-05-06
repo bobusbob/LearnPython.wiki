@@ -62,6 +62,13 @@ SELECT * FROM my_contacts;
 SELECT drink_name,main,SECOND FROM easy_drinks
 WHERE main = 'Содовая'
 ```
+Выбрка с объединенным условием:
+```
+SELECT * from doughnut_ratings
+WHERE type_loc='с глазурью'
+AND
+rating = 7
+```
 
 ### Просмотр структуры таблицы
 `DESC my_contacts;`
