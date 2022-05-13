@@ -279,3 +279,39 @@ frame.Show()
 app.MainLoop()
 ```
 ---
+# Context menu
+## Создание контекстного меню
+
+![изображение](https://user-images.githubusercontent.com/77441119/168284133-86cc5a57-4c70-4e22-b7fd-98482597c03e.png)
+```
+# Создание контекстного меню
+# ---------------------------------------------------------------
+# Создаем событие для содания контекстного меню по правой клавише
+        self.Bind(wx.EVT_RIGHT_DOWN, self.OnRightDown)
+# Создаем контекстное меню
+        self.ctx = wx.Menu()
+        it_min = self.ctx.Append(wx.ID_ANY, 'Минимизировать')
+        it_max = self.ctx.Append(wx.ID_ANY, 'Распахнуть')
+# свяжем пункты меню с обработчиками
+        self.Bind(wx.EVT_MENU, self.onMinimize, it_min)
+        self.Bind(wx.EVT_MENU, self.onMaximize, it_max)
+# Обработчики событий пунктов меню
+    def onMinimize(self, event):
+        self.Iconize()  # метод сворачивает окно
+
+    def onMaximize(self, event):
+        self.Maximize()  # метод разворачивает окно
+# ---------------------------------------------------------
+
+# метод для события создания контекстного меню
+# Для создания контекстного меню вызываем метод PopupMenu(), event.GetPosition() - указываем в
+# какой позиции будем отображать контекстное меню, которое равно MouseEvent -текущим координатам
+# щелчка мыши
+# Информация о методе подробно https://docs.wxpython.org/wx.Event.html?highlight=event#wx.Event
+    def OnRightDown(self, event):
+        self.PopupMenu(self.ctx, event.GetPosition())
+# ------------------------------------------------------------------
+```
+![изображение](https://user-images.githubusercontent.com/77441119/168284209-4b956ac5-4721-4c97-b4ed-865299f718bf.png)
+ 
+
