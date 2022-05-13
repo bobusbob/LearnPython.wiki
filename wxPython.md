@@ -185,4 +185,93 @@ fileMenu.AppendSeparator() – горизонтальная линия, кото
 ```
 fileMenu.AppendSubMenu(expMenu1, '&Экспорт')  # добавляет Подменю
 ```
+## Create menu - CODE:
+```
+import wx
+# Создаем класс на основе wx.Frame с конструктором
+APP_EXIT = 1  # константа id пункта меню
+VIEW_STATUS = 2
+VIEW_RGB = 3
+VIEW_sRGB = 4
 
+class MyFrame(wx.Frame):
+    def __init__(self, parent, title):
+        super().__init__(parent, title=title)
+
+        menubar = wx.MenuBar()  # содаем панель меню для форму
+        fileMenu = wx.Menu()  # создаем меню для панели
+        item = wx.MenuItem(fileMenu, APP_EXIT, 'Выход\tCtrl+q', 'Выход из приложения')  # создаем
+        # пункт меню, \tCtrl+q - означает добавление команды на горячие клавиши
+        # item.SetBitmap(wx.Bitmap('exit.png'))  # добавляем картинку (иконку) в пункт меню
+        # Раздел добавления пунктов меню, добавляем через предопределенные события
+
+        # Добапвляем вторую вкладку в существующее меню
+        expMenu1 = wx.Menu()
+        expMenu1.Append(wx.ID_ANY, 'Экспорт изображения')
+        expMenu1.Append(wx.ID_ANY, 'Экспорт видео')
+        expMenu1.Append(wx.ID_ANY, 'Экспорт данных')
+        # ------------------------------------------
+        # Добапвляем третью вкладку в существующее меню
+        expMenu2 = wx.Menu()
+        self.VStatus = expMenu2.Append(VIEW_STATUS, 'Статус', kind=wx.ITEM_CHECK)  # добавляем
+        # пункт меню с видом wx.ITEM_CHECK? для удобства работы создаем переменную с добавленным
+        # пунктом
+        self.RGB = expMenu2.Append(VIEW_RGB, 'RGB', kind=wx.ITEM_RADIO)  # добавляем пункт типа
+        # RADIO
+        self.sRGB = expMenu2.Append(VIEW_sRGB, 'sRGB', kind=wx.ITEM_RADIO)  # добавляем пункт типа
+        # RADIO
+        # ------------------------------------------
+
+        fileMenu.Append(wx.ID_NEW, '&Новый\tCtrl+N')
+        fileMenu.Append(wx.ID_OPEN, '&Открыть\tCtrl+O')
+        fileMenu.Append(wx.ID_SAVE, '&Сохранить\tCtrl+S')
+        fileMenu.AppendSeparator()  # добавляет разделитель
+        fileMenu.AppendSubMenu(expMenu1, '&Экспорт')  # добавляет Подменю
+        fileMenu.Append(wx.MenuItem(fileMenu, wx.ID_FILE, 'Приложение 1', 'Запуск приложения 1'))
+        # второй способ создание и добавление пункта
+        fileMenu.AppendSeparator()
+        fileMenu.Append(item)  # добавляем пункт меню на вкладку
+        # Добапвляем вторую вкладку в меню
+        expMenu = wx.Menu()
+        expMenu.Append(wx.ID_ANY, 'Экспорт изображения')
+        expMenu.Append(wx.ID_ANY, 'Экспорт видео')
+        expMenu.Append(wx.ID_ANY, 'Экспорт данных')
+        # ------------------------------------------
+
+
+        menubar.Append(fileMenu, '&File')  # добавляем вкладку на панель, '&File' - можно
+        # использовать сокращение ALT-F для быстрого доступа к команде на форме
+        menubar.Append(expMenu1, '&Exp')  # обавлена вторая вкладка
+        menubar.Append(expMenu2, '&Exp2')  # обавлена вторая вкладка
+        self.SetMenuBar(menubar)  # добаляем панель на форму
+        self.Bind(wx.EVT_MENU, self.onQuit,id=APP_EXIT)  # Метод Bind()создает событие для объекта,
+        # wx.EVT_MENU - событие связанное с меню, self.onQuit - ссылка на функцию (без скобок),
+        # которая создает событие, item - сам пункт меню
+        self.Bind(wx.EVT_MENU, self.onStatus, id=VIEW_STATUS)
+        self.Bind(wx.EVT_MENU, self.onImageType, id=VIEW_RGB)
+        self.Bind(wx.EVT_MENU, self.onImageType, id=VIEW_sRGB)
+
+    def onQuit(self, event):
+        self.Close()
+
+    def onStatus(self, event):
+        if self.VStatus.IsChecked():
+            print('Показать статусную строку')
+        else:
+            print('Скрыть статусную строку')
+
+    def onImageType(self, event):
+        if self.RGB.IsChecked():
+            print('Режим RGB')
+        else:
+            print('Режим sRGB')
+
+
+app = wx.App()
+
+frame = MyFrame(None, 'Hello World!')
+frame.Centre()
+frame.Show()
+
+app.MainLoop()
+```
