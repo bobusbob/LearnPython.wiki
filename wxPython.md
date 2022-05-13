@@ -185,6 +185,9 @@ fileMenu.AppendSeparator() – горизонтальная линия, кото
 ```
 fileMenu.AppendSubMenu(expMenu1, '&Экспорт')  # добавляет Подменю
 ```
+### Типы подменю
+![изображение](https://user-images.githubusercontent.com/77441119/168261005-526d6745-2845-43fd-a592-2f8737063ff1.png)
+
 ## Create menu - CODE:
 ```
 import wx
@@ -275,3 +278,4 @@ frame.Show()
 
 app.MainLoop()
 ```
+---
