@@ -22,3 +22,11 @@ SELECT prod_name FROM products LIMIT 5;
 SELECT prod_name FROM products LIMIT 5 OFFSET 5;
 ```
 Первая извлекаемая строка имеет индекс 0
+## Комментарий
+```
+SELECT prod_name FROM products  -- это коментарий
+
+# Это комментарий
+
+/* SELECT prod_name FROM products */  -- это комментарий с открывающими и закрывающимися тегами
+```
