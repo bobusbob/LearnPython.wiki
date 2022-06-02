@@ -22,6 +22,36 @@ SELECT prod_name FROM products LIMIT 5;
 SELECT prod_name FROM products LIMIT 5 OFFSET 5;
 ```
 Первая извлекаемая строка имеет индекс 0
+## ORDER BY
+```
+SELECT prod_name FROM products
+ORDER BY prod_name
+```
+Для сортировки извлекаемых данных SELECT-ом, указывается имя одного или нескольких столбцов\
+Местоположение последнее в инструкции SELECT\
+Данные могут сортироваться и по столбцу, который не извлекался
+### Сортировка по нескольким столбцам
+Для сортировке указать несколько столбцов через запятую
+```
+SELECT prod_name FROM products
+ORDER BY prod_price, prod_name
+```
+### Сортировка по положению столбца
+Порядок можно указать не по имени столбца, а по относительному положению столбца
+```
+SELECT prod_id, prod_price, prod_name FROM products
+ORDER BY 2, 3
+```
+### Указание направления сортировки
+Сортировка по возрастанию - по умолчанию (ASC)\
+Сортировка по убыванию - **DESC**
+```
+SELECT prod_id, prod_price, prod_name FROM products
+ORDER BY prod_price DESC, prod_name
+```
+Сортировка DESC применяется к полю, рядом с которым стоит\
+Если необходимо сортировка по убыванию по нескольким столбцам, указать для каждого
+
 ## Комментарий
 ```
 SELECT prod_name FROM products  -- это коментарий
