@@ -22,6 +22,23 @@ SELECT prod_name FROM products LIMIT 5;
 SELECT prod_name FROM products LIMIT 5 OFFSET 5;
 ```
 Первая извлекаемая строка имеет индекс 0
+## WHERE
+Для фильтрации данных используют критерий отбора, называется условием фильтрации\
+Указывается сразу после названия таблицы
+```
+SELECT prod_id, prod_price, prod_name FROM products
+WHERE prod_price = 3.49
+```
+### Операторы в WHERE
+![изображение](https://user-images.githubusercontent.com/77441119/171610513-5c4f7471-5afa-4301-b7dd-01080cf63498.png)
+#### BETWEEN
+Для сравнения с диапазоном значений используют BETWEEN
+```
+SELECT * FROM products
+WHERE prod_price BETWEEN 5 and 10
+```
+#### Проверка на отсутствующее значение
+Чтобы проверить столбец на NULL используют выражение IS NULL
 ## ORDER BY
 ```
 SELECT prod_name FROM products
@@ -37,7 +54,8 @@ SELECT prod_name FROM products
 ORDER BY prod_price, prod_name
 ```
 ### Сортировка по положению столбца
-Порядок можно указать не по имени столбца, а по относительному положению столбца
+Порядок можно указать не по имени столбца, а по относительному положению столбца\
+ORDER BY всегда объявляется после WHERE 
 ```
 SELECT prod_id, prod_price, prod_name FROM products
 ORDER BY 2, 3
